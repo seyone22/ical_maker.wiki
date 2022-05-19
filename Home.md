@@ -23,3 +23,5 @@ TODO: Inform the user if no events matching the criteria are encountered, and ha
 TODO: Inform the user if the wrong file name is entered, and allow user to retry.
 
 TODO: Extend the program to be able to view, edit, and create single .ics events.
+
+TODO: Extend the program to work with different timezones, and include timezone data in the .ics file generated
