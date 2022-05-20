@@ -16,7 +16,7 @@ timetable should be in the format described in test.csv. All lines should contai
 ## TODOs
 
 
-TODO: Get the array data from a .config file, so that it is easily modifiable by the user
+~~TODO: Get the array data from a .config file, so that it is easily modifiable by the user~~
 
 TODO: Inform the user if no events matching the criteria are encountered, and halt file generation.
 
