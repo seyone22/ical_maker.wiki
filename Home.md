@@ -18,9 +18,9 @@ timetable should be in the format described in test.csv. All lines should contai
 
 ~~TODO: Get the array data from a .config file, so that it is easily modifiable by the user~~
 
-TODO: Inform the user if no events matching the criteria are encountered, and halt file generation.
+~~TODO: Inform the user if no events matching the criteria are encountered, and halt file generation.~~
 
-TODO: Inform the user if the wrong file name is entered, and allow user to retry.
+~~TODO: Inform the user if the wrong file name is entered, and allow user to retry.~~
 
 TODO: Extend the program to be able to view, edit, and create single .ics events.
 
